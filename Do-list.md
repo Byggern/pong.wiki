@@ -1,3 +1,3 @@
 Do...
 * ...split functionality into separate, well documented modules/files as often as possible
-** Thus: Keep files relatively short and clearly compartmentalized
+    * Thus: Keep files relatively short and clearly compartmentalized
