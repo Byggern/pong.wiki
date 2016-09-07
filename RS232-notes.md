@@ -1,0 +1,1 @@
+The serial port we use is on COM1.
